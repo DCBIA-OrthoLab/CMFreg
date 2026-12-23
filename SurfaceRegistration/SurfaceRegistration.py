@@ -160,7 +160,7 @@ class SurfaceRegistrationWidget(ScriptedLoadableModuleWidget):
         self.movingModel.connect('clicked()', self.onMovingModelRadio)
         # Select ROI
         self.cleanerButton.connect('clicked()', self.onCleanButton)
-        self.landmarkComboBox.connect('currentIndexChanged(QString)', self.onLandmarkComboBoxChanged)
+        self.landmarkComboBox.connect('currentIndexChanged(int)', self.onLandmarkComboBoxChanged)
         self.radiusDefinitionWidget.connect('valueChanged(double)', self.onRadiusValueChanged)
         # output modification
         self.outputModelSelector.connect('currentNodeChanged(vtkMRMLNode*)', self.onOutputModelChanged)
